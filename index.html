@@ -48,7 +48,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
 /* ввод значений */
 .vals-grid{display:grid;gap:14px;margin-bottom:18px}
-.val{border-radius:18px;padding:14px 16px;min-width:0;width:100%;overflow:hidden}\n.val label{min-width:0}\n.val label small{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}\n.stepper{min-width:0;max-width:100%}
+.val{border-radius:18px;padding:14px 16px}
 .val.sys{background:var(--sys-bg);--c:var(--sys)} .val.dia{background:var(--dia-bg);--c:var(--dia)} .val.pul{background:var(--pul-bg);--c:var(--pul)}
 .val label{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-weight:800;margin-bottom:8px}
 .val label small{color:var(--muted);font-weight:600;font-size:.8rem}
@@ -89,7 +89,7 @@ textarea{min-height:64px;resize:vertical}
 
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-size:.85rem;font-weight:700}
 .legend i{display:inline-block;width:22px;height:5px;border-radius:3px;vertical-align:middle;margin-right:6px}
-svg.chart{width:100%;height:auto;display:block}
+svg.chart{width:100%;max-width:100%;height:auto;display:block}\n#chart{min-width:0;max-width:100%;overflow:hidden}\n.card{min-width:0;max-width:100%}\nmain,header,nav{min-width:0;max-width:100%}\ntable{display:block;max-width:100%;overflow-x:auto}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
 .stat{background:#F5F8FB;border-radius:14px;padding:12px}
 .stat small{display:block;color:var(--muted);font-weight:700}
